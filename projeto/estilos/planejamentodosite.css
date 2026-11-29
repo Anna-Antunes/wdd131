@@ -1,0 +1,113 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+   
+}
+body {
+font-family: "Lora", serif;
+
+}
+
+
+main {
+    margin: 20px auto;
+    padding: 10px;
+    text-align: center;
+    max-width: 100%;
+}
+    
+
+
+header{
+background-color: #5A0001;
+padding-top: 5px;
+color: white;
+font-size: 15px;
+text-align: center;
+}
+
+footer{
+background-color:#5A0001;
+color: white;
+padding: 10px;
+text-align: center;
+}
+
+main h2{
+margin-bottom: 30px;
+margin-top: 20px;
+font-size: 30px;
+
+}
+
+main p{
+font-size: 20px;
+}
+
+.cor1{
+background-color:#000;
+color: white;
+
+
+}
+.cor2{
+background-color: #5A0001;
+color: white;
+}
+
+.cores
+{
+width: 100%;
+margin: 30px auto;
+text-align: center;
+table-layout: fixed;
+}
+
+.cores td,
+.cores th {
+overflow-wrap: break-word;
+    
+}
+
+.wireframe{
+padding-bottom: 30px;
+}
+
+.wireframepc{
+padding-top: 30px ;
+}
+
+.wireframediv p{
+padding: 20px;
+font-weight: bold;
+
+}
+
+
+@media screen and (max-width: 500px){
+
+
+.wireframepc{
+width: 80%;
+}
+
+.wireframe{
+width: 80%;
+}
+
+main h2{
+font-size: 20px;
+
+}
+
+main p{
+font-size: 15px;
+}
+
+header{
+font-size: 8px;
+
+}
+
+}
