@@ -60,6 +60,7 @@ header p {
 #menu::before {
 	content: "≡";
     background-color:steelblue;
+	color: #000;
 }
 
 nav {
