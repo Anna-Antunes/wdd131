@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Página de Formulário de avaliação do produto">
+    <meta name="description" content="Página de Formulário de avaliação do produto com página de agradecimentos e contagem.">
     <meta name="author" content="Anna Antunes">
     <title>Avaliação do Produto</title>
     <link rel="stylesheet" href="estilos/formulario.css">
@@ -25,11 +25,11 @@
     <fieldset>
         <legend>Classificação Geral</legend>
         <div class="estrelas">
-        <label><input type="radio" id="umaEstrela" name="classificacao" value="1" required>☆</label>
-        <label><input type="radio" id="duasEstrelas"  name="classificacao" value="2" required>☆☆</label>
-        <label><input type="radio" id="tresEstrelas"  name="classificacao" value="3" required>☆☆☆</label>
-        <label><input type="radio" id="quatroEstrelas" name="classificacao" value="4" required>☆☆☆☆</label>
-        <label><input type="radio" id="cincoEstrelas" name="classificacao" value="5" required>☆☆☆☆☆</label>
+        <label for="umaEstrela"><input type="radio" id="umaEstrela" name="classificacao" value="1" required>☆</label>
+        <label for="duasEstrelas"><input type="radio" id="duasEstrelas"  name="classificacao" value="2" required>☆☆</label>
+        <label for="tresEstrelas"><input type="radio" id="tresEstrelas"  name="classificacao" value="3" required>☆☆☆</label>
+        <label for="quatroEstrelas"><input type="radio" id="quatroEstrelas" name="classificacao" value="4" required>☆☆☆☆</label>
+        <label for="cincoEstrelas"><input type="radio" id="cincoEstrelas" name="classificacao" value="5" required>☆☆☆☆☆</label>
         </div>
     </fieldset>
 
@@ -44,10 +44,10 @@
        </legend>
         
 
-            <label><input type="checkbox" id="durabilidade" name="durabilidade" value="sim">Durabilidade</label>
-            <label><input type="checkbox" id="Facilidade" name="Facilidade" value="sim">Facilidade de Uso</label>
-            <label><input type="checkbox" id="desempenho" name="desempenho" value="sim">Desempenho</label>
-            <label><input type="checkbox" id="design" name="design" value="sim">Design</label>
+            <label for="durabilidade"><input type="checkbox" id="durabilidade" name="durabilidade" value="sim">Durabilidade</label>
+            <label for="facilidade"><input type="checkbox" id="facilidade" name="facilidade" value="sim">Facilidade de Uso</label>
+            <label for="desempenho"><input type="checkbox" id="desempenho" name="desempenho" value="sim">Desempenho</label>
+            <label for="design"><input type="checkbox" id="design" name="design" value="sim">Design</label>
     </fieldset>
 
     <fieldset>
@@ -55,14 +55,14 @@
         <span class="opcional">(Opcional)</span>
         </legend>
         
-        <textarea name="avaliacaoEscrita" id="avaliacaoEscrita"></textarea>
+        <label for="avaliacaoEscrita"><textarea name="avaliacaoEscrita" id="avaliacaoEscrita"></textarea></label>
     </fieldset>
 
     <fieldset>
    <legend>
         Seu Nome <span class="opcional">(Opcional)</span>
     </legend>
-    <label>Nome:<input type="text" id="nome" name="nome"></label>
+    <label for="nome">Nome:<input type="text" id="nome" name="nome"></label>
     </fieldset>
 
     <fieldset>
@@ -70,6 +70,9 @@
     </fieldset>
    </form>
 </main>
+<body>
+    
+</body>
 <footer><p>&copy; <span id="anoatual"></span> 🌅 Anna Antunes🌅 Salvador</p>
 <p>Última modificação: <span id="ultimaModificacao"> </span></p></footer>
 </body>
