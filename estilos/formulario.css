@@ -1,0 +1,157 @@
+ header{
+    background-color: black;
+    color: white;
+    padding-top: 10px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+form{
+    background-color: #F2F1E1;
+}
+
+main {
+    padding: 0 2%;
+    min-height: 20rem;
+}
+
+
+.fw1 fieldset{
+    margin: 2rem 0;
+    border: none;
+    border-radius: 6px;
+    padding: .5rem 2%;
+    font-weight: bolder;
+}
+
+.fw1 legend {
+    color:black;
+    padding: 0 .5rem;
+    font-weight: bolder;
+
+}
+
+.fw1 legend span {
+    font-weight: normal;
+    color: #000a6f;
+    padding-left: 4px;
+}
+
+.fw1 label{
+    display: block;
+    padding-top: 1rem;
+    color: black;
+    font-size: .9rem;
+}
+
+.fw1 div{
+    padding-top: 1.2rem;
+    color:black;
+    font-size: .9rem;
+}
+
+.fw1 input[type="text"],
+.fw1 input[type="tel"],
+.fw1 input[type="email"],
+.fw1 input[type="url"],
+.fw1 input[type="date"],
+.fw1 select,
+.fw1 input[type="number"]                                                                                                                                                       
+ {
+   background-color: #eee;
+   display: block;
+   border: solid 1px #999;
+   border-radius: 6px;
+   padding: .75rem;
+   color: #555;
+   width: 90%;
+   max-width: 400px;
+}
+
+
+.fw1 input[type="radio"],
+.fw1 input[type="checkbox"] {
+    margin-right: 6px;
+ 
+}
+
+.fw1 input[type="submit"]{
+    border-radius: none;
+    background-image: linear-gradient(#9c2c13, #6f200e);
+    color: #fff;
+    border-radius: 6px;
+    padding: .8rem;
+    width: 96%;
+    max-width: 400px;
+    margin: -1rem 2% 2rem 2%;
+    box-shadow: 1 px 1px 4px #999;
+}
+
+.fw1 input:required{
+    border-bottom: solid 8px red;
+}
+
+.fw1 input:required:valid{
+    border-bottom: solid 8px green;
+}
+footer{
+background-color:black;
+color: white;
+padding: 10px;
+text-align: center;
+}
+
+#avaliacaoEscrita{
+    height: 100px;
+    width: 90%;
+}
+
+.estrelas{
+    display: flex;
+
+}
+
+.estrelas label{
+display: flex;
+flex-direction: column-reverse;
+margin: 10px;
+text-align: center;
+}
+
+.botao{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.nomeProduto{
+    font-weight: bolder;
+    margin-left: 10px;
+}
+
+#produtos{
+    margin-left: 8px;
+    margin-top: 20px;
+
+}
+
+@media only screen and (min-width: 32.5em) {
+	h1 {
+		font-size: 2rem;
+	}
+
+	form {
+		width: 1000px;
+        margin: 0 auto;
+        margin-top: 20px;
+        
+	}
+
+    body{
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+}

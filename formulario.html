@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de Formulário de avaliação do produto">
+    <meta name="author" content="Anna Antunes">
+    <title>Avaliação do Produto</title>
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <script src="scripts/formulario.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>Avaliação do Produto</h1>
+</header>
+<main>
+
+    <form method="GET" action="avaliacao.html" class="fw1">
+
+    <label class="nomeProduto" for="produtos">Nome do Produto</label>
+     <select id="produtos" name="produtos" required>
+    <option value="" disabled selected>Escolha um Produto</option>
+    </select>
+
+    <fieldset>
+        <legend>Classificação Geral</legend>
+        <div class="estrelas">
+        <label><input type="radio" id="umaEstrela" name="classificacao" value="1" required>☆</label>
+        <label><input type="radio" id="duasEstrelas"  name="classificacao" value="2" required>☆☆</label>
+        <label><input type="radio" id="tresEstrelas"  name="classificacao" value="3" required>☆☆☆</label>
+        <label><input type="radio" id="quatroEstrelas" name="classificacao" value="4" required>☆☆☆☆</label>
+        <label><input type="radio" id="cincoEstrelas" name="classificacao" value="5" required>☆☆☆☆☆</label>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Data de Instalação</legend>
+        <label><input type="date" id="data" name="data"></label>
+    </fieldset>
+
+    <fieldset>
+       <legend>Quais recursos você achou úteis no Produto?
+        <span class="recursos">(Marque todos os que se aplicam)</span>
+       </legend>
+        
+
+            <label><input type="checkbox" id="durabilidade" name="durabilidade" value="sim">Durabilidade</label>
+            <label><input type="checkbox" id="Facilidade" name="Facilidade" value="sim">Facilidade de Uso</label>
+            <label><input type="checkbox" id="desempenho" name="desempenho" value="sim">Desempenho</label>
+            <label><input type="checkbox" id="design" name="design" value="sim">Design</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Avaliação Escrita
+        <span class="opcional">(Opcional)</span>
+        </legend>
+        
+        <textarea name="avaliacaoEscrita" id="avaliacaoEscrita"></textarea>
+    </fieldset>
+
+    <fieldset>
+   <legend>
+        Seu Nome <span class="opcional">(Opcional)</span>
+    </legend>
+    <label>Nome:<input type="text" id="nome" name="nome"></label>
+    </fieldset>
+
+    <fieldset>
+        <input type="submit" value="Plublicar Avaliação">
+    </fieldset>
+   </form>
+</main>
+<footer><p>&copy; <span id="anoatual"></span> 🌅 Anna Antunes🌅 Salvador</p>
+<p>Última modificação: <span id="ultimaModificacao"> </span></p></footer>
+</body>
+</html>
