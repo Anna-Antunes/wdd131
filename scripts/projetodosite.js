@@ -190,20 +190,3 @@ if(itemLocalStorage !== null)
 }
 
 
-
-
-/*
-
-document.querySelector('#new').addEventListener('click', () => {
-toggleActive(document.querySelector('#new'))
-listaDeLivros(templos.filter(livros => new Date (templo.consagracao) > new Date("2000-01-01")));
-})
-
-document.querySelector('#large').addEventListener('click', () => {
-toggleActive(document.querySelector('#large'))
-listaDeTemplos(templos.filter(templo => templo.area > 90000));
-})
-
-document.querySelector('#small').addEventListener('click', () => {
-toggleActive(document.querySelector('#small'))
-listaDeTemplos(templos.filter(templo => templo.area < 10000)); */
