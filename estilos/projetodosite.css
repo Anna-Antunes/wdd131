@@ -458,7 +458,7 @@ display: none;
 
 
 
-@media (max-width: 700px) {
+@media (max-width: 800px) {
     .conteudoMain {
         flex-direction: column;
     }
@@ -552,6 +552,10 @@ color: white;
     display: block;
 }
 
+.hero img{
+    width: 100%;
+}
+
 .imagem img{
     display: none;
 }
@@ -572,4 +576,21 @@ color: white;
 }
 
 
+}
+
+@media (min-width: 800px) and (max-width: 1700px)
+{
+    .hero .hero2{
+        display: none;
+    }
+
+    .hero .hero3{
+        display: none;
+    }
+
+    .hero {
+        display: flex;
+        justify-content: space-around;
+
+    }
 }
