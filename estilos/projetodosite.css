@@ -1,0 +1,581 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+   
+}
+body {
+    font-family: "Lora", serif;
+    background-color: #FFF9F0;
+
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    background-color: #5A0001;
+    padding: 10px;
+    font-size: 15px;
+    align-items: center;
+
+}
+
+.logo-texto{
+    display: flex;
+    color: #fff;
+    flex-direction: column;
+    padding-left: 20px;
+    font-size: 20px;
+
+}
+
+header nav li a {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+
+}
+
+header nav{
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+
+nav ul {
+display: flex;
+list-style: none;
+gap: 30px;
+
+}
+
+header img {
+    width: 100px;
+    height: auto;
+}
+
+.hero{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+
+
+}
+
+.hero img {
+    width: 475px;
+    height: auto;
+    padding-top: 3px;
+}
+
+
+main h1{
+background-color:  #5A0001;
+color: #fff;
+text-align: center;
+font-size: 30px;
+margin-top: 3px;
+}
+
+main h2{
+    font-size: 20px ;
+    padding: 18px;
+    border: 3px solid #5A0001;
+    border-radius: 6px;
+    background-color: #FFF9F0;
+    margin-top: 10px;
+    margin-left: 7px;
+    margin-right: 7px;
+
+   
+}
+
+.enquete {
+    max-width: 550px;
+    margin: 40px 40px;
+    padding: 40px;
+    border: 2px solid #5A0001;
+    border-radius: 12px;
+    background-color: #FFF9F0;
+}
+
+.enquete h2 {
+    color: #5A0001;
+    margin-bottom: 10px;
+}
+
+.enquete fieldset{
+    border: none;
+}
+
+.enquete legend {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.enquete label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #D8B8B8;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.enquete label:has(input:checked) {
+    border-color: #5A0001;
+    background-color: #F3E5E5;
+}
+
+.enquete input {
+    accent-color: #5A0001;
+}
+
+.enquete span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.enquete small {
+    color: #000;
+    font-weight: bolder;
+}
+
+.enquete button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 10px 20px;
+    background-color: #5A0001;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-family: "Lora", serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.ultimasLeituras {
+    max-width: 550px;
+    margin: 40px 20px;
+    padding: 25px;
+    border: 2px solid #5A0001;
+    border-radius: 12px;
+    background-color: #FFF9F0;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+.ultimasLeituras h2 {
+    color: #5A0001;
+    margin-bottom: 10px;
+}
+
+.lista-livros {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.livro {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px;
+    border: 1px solid #D8B8B8;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.livro strong {
+    color: #5A0001;
+}
+
+.livro small {
+    color: #000;
+}
+
+.conteudoMain {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.enquete,
+.ultimasLeituras {
+    flex: 1;
+    margin: 20px 40px 20px;
+    padding: 20px;
+    
+}
+
+
+.botaoleituras {
+    text-align: left;
+    padding: 30px;
+    margin: 40px auto;
+   
+}
+
+.imagem h2 {
+    color: #5A0001;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.conteudoLeitura{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.botaoleituras p {
+    max-width: 500px;
+    line-height: 1.6;
+    text-align: left;
+    font-size: 30px;
+    padding: 1px;
+    font-weight: bolder;
+}
+
+.botaoleituras a {
+    display: inline-block;
+    padding: 15px 15px;
+    background-color:#000;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 10px;
+   
+}
+
+.escolhido{
+    font-size: 25px;
+    background-color: #D8B8B8;
+    padding: 10px;
+
+}
+
+
+
+.obrigada img {
+    display: block;
+    margin: 0 auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+
+.botaoleituras a:hover {
+    background-color: #5A0001;
+}
+
+.imagem{
+   display: flex;
+   flex-direction: column;
+   text-align: center;
+   background-color: #D8B8B8;
+
+}
+
+.imagem img{
+    max-width: 600px;
+    margin-top: 50px;
+    border-radius: 3px;
+    border: 15px solid #5A0001;
+    margin-bottom: 50px;
+}
+
+/*  formulario */
+
+.formulario fieldset{
+    margin: 2rem 0;
+    border: 1px solid #000;
+    border-radius: 6px;
+    padding: .5rem 2%;
+    font-weight: bolder;
+}
+
+.formulario legend {
+    color: #000;
+    padding: 0 .5rem;
+
+}
+
+.formulario label{
+    display: block;
+    padding-top: 1rem;
+    color: #000;
+    font-size: .9rem;
+}
+
+.formulario div{
+    padding-top: 1.2rem;
+    color: #000;
+    font-size: .9rem;
+    font-weight: bolder;
+}
+
+.formulario input[type="text"],
+.formulario input[type="tel"],
+.formulario input[type="email"]
+
+ {
+   background-color: #eee;
+   display: block;
+   border: solid 1px #000;
+   border-radius: 6px;
+   padding: .75rem;
+   color: #000;
+   width: 100%;
+   max-width: 400px;
+}
+
+.formulario input[type="radio"]
+{
+    margin-right: 6px;
+    margin-top: 5px;
+}
+
+
+.formulario input[type="submit"]{
+    border-radius: none;
+    background-image: linear-gradient(#5A0001);
+    color: #fff;
+    border-radius: 6px;
+    padding: .8rem;
+    width: 96%;
+    max-width: 400px;
+    margin: -1rem 2% 2rem 2%;
+    box-shadow: 1px 1px 4px #000;
+}
+
+.formulario input:required{
+    border-bottom: solid 8px #5A0001;
+}
+
+.formulario input:required:valid{
+    border-bottom: solid 8px green;
+}
+
+
+footer{
+background-color:#5A0001;
+color: white;
+padding: 10px;
+text-align: center;
+}
+
+.inscricaoForm
+{
+    text-align: left;
+    padding: 30px;
+    margin: 40px auto;
+    display: flex;
+    gap: 100px;
+}
+
+main .fotos {
+    justify-content: center;
+    max-width: 800px;
+	margin: 0 auto;
+    margin-top: 80px;
+	display:grid;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+
+main figure{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    
+
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+	margin: 8px;
+	display: flex;
+    flex-direction: column;
+	background-color:#f3f4f5;
+	
+}
+
+.card img {
+    width: 500px;
+}
+
+.card figcaption{
+font-weight: bolder;
+font-size: 20px;
+margin-top: 20px;
+
+}
+
+.card span{
+color: #000;
+font-weight: bold;
+
+}
+
+#filtros{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.filtrarPor{
+    color: #5A0001;
+    margin-bottom: 20px;
+    font-size: 26px;
+    text-align: center;
+}
+
+
+#filtros button{
+    border-radius: none;
+    background-image: linear-gradient(#5A0001);
+    color: #fff;
+    border-radius: 6px;
+    padding: .8rem;
+    box-shadow: 1px 1px 4px #000;  
+    cursor: pointer; 
+}
+
+#filtros button:hover{
+    background-image:linear-gradient( #000);
+}
+
+#filtros .active{
+    background-image:linear-gradient( #000);
+}
+
+#menu{
+display: none;
+}
+
+
+
+@media (max-width: 700px) {
+    .conteudoMain {
+        flex-direction: column;
+    }
+
+    .faleConosco .conteudoLeitura {
+        grid-template-columns: 1fr;
+    }
+
+    .inscricaoForm
+    {
+        flex-direction: column;     
+    }
+
+    main .fotos {
+    justify-content: center;
+    max-width: 800px;
+	margin: 0 auto;
+	display:grid;
+	grid-template-columns: 1fr;
+    }
+
+    .card img {
+    width: 100%;
+    }
+
+    #filtros{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #filtros button{
+        width: 50%;
+    }
+
+    #menu {
+	display: block;
+	font-size: 2rem;
+	font-weight: 700;
+	text-decoration: none;
+	padding: 0.5rem 0.75rem;
+	background-color:steelblue;
+	color: white;
+    }
+
+    header {
+    flex-wrap: wrap;
+}
+
+header nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin: 0;
+}
+
+#menu {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    background-color: #5A0001;
+    color: white;
+}
+
+#menu::before {
+    content: "≡";
+}
+
+#menu.show::before {
+    content: "X";
+}
+
+.navigation {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+.navigation.show {
+    display: flex;
+}
+
+nav {
+display: flex;
+background-color: #5A0001;
+font-size: 30px;
+justify-content: space-between;
+color: white;
+}
+
+.hero
+{
+    display: block;
+}
+
+.imagem img{
+    display: none;
+}
+
+.conteudoLeitura{
+    display: block;
+}
+
+.obrigada img {
+  width: 100%;
+  margin-bottom: 127px;
+}
+
+
+}

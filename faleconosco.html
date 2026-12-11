@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site interativo do Clube do Livro Tempo de Tela. Leituras/Indicações de livros e resenhas. ">
+    <meta name="author" content="Anna Antunes">
+    <title>Tempo de tela - Fale Conosco</title>
+    <link rel="stylesheet" href="estilos/projetodosite.css">
+    <script src="scripts/projetodosite.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<header>
+    
+    <img src="imagens/logo.webp" alt="Clube do Livro">
+    <div class="logo-texto">
+    <p>Tempo de tela</p>
+    <p>Clube do livro</p>
+    </div>
+    <nav>
+        <a id="menu" href="#" aria-label="Abrir Menu"></a>
+            <ul class="navigation">
+                <li><a href="projetodosite.html">Página Inicial</a></li>
+                <li><a href="nossasLeituras.html">Nossas Leituras</a></li>
+                <li><a href="faleconosco.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+</header>
+ 
+<main>
+   <div class="imagem">
+        
+    <h2>Deseja entrar para o clube? 🕮</h2>
+      
+       <div class="inscricaoForm">
+        
+            <section class="ultimasLeituras">
+            <h2>Horários das reuniões: 🕮</h2>
+            <div class="lista-livros">
+
+            <div class="livro">
+                <p>Terça-feira: 20:00 às 21:00h</p>  
+                <small>Livro : Noites Brancas - Fiódor Dostoiévski</small>
+            </div>
+            
+
+            <div class="livro">
+                <p>Quinta-feira: 19:00 às 20:00h</p>
+                <small>Jesus, O Cristo - James E. Talmage</small>
+            </div>
+
+            <div class="livro">
+                <p>Sábado: 18:00 às 19:30h</p>
+                <small>Orgulho e Preconceito - Jane Austen</small>
+            </div>
+            
+            </section>
+       
+            
+             <div class="conteudoFormulario">
+                 <h1>Formulário de Inscrição no Clube</h1>
+                    <form method="GET" action="agradecemos.html" class="formulario">
+                        <fieldset>
+                            <legend>Informações do Candidato</legend>
+                            <label>Nome:*<input type="text" name="nome" required></label>
+                            <label>Sobrenome:*<input type="text" name="Sobrenome" required></label>
+                            <label>Telefone:*<input type="tel" name="fone" placeholder="40028922"></label>
+                            <label>Email:*<input type="email" name="Email" placeholder="leitor@livrosecia.com" required></label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Horário de reunião escolhido:</legend>
+                            <div>Terça-feira:</div>
+                            <label><input type="radio" name="reuniao" value="Terça-feira - Noites Brancas">Noites Brancas</label>
+                            
+                            <div>Quinta-feira:</div>
+                            <label><input type="radio" name="reuniao" value="Quinta-feira - Jesus, O Cristo">Jesus, O Cristo</label>
+
+                            <div>Sábado:</div>
+                            <label><input type="radio" name="reuniao" value="Sábado - Orgulho e Preconceito">Orgulho e Preconceito</label>
+                        </fieldset>
+
+                        <input type="submit" value="Entrar no Clube">
+                    </form>
+             </div>
+           
+        </div>
+    </div>
+</main>
+    
+
+<footer>
+    <p>&copy; <span id="anoatual"></span> 🌁Anna Antunes🌁 Mogi Mirim/SP</p>
+    <p>Última modificação: <span id="ultimaModificacao"> </span></p>
+</footer> 
+</body>
