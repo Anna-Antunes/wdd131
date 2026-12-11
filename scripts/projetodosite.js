@@ -184,10 +184,16 @@ if(itemLocalStorage !== null)
 
     const livroEscolhido = document.querySelector('#livroescolhido')
 
-    if(livroEscolhido)
-    {
-       livroEscolhido.textContent = itemLocalStorage;
-    }
+    if (livroEscolhido) {
+    const clube = {
+        nome: "Tempo de Página",
+        diaEscolhido: itemLocalStorage
+    };
+
+    document.querySelector("#nomeClube").textContent = clube.nome;
+
+    livroEscolhido.textContent = clube.diaEscolhido;
+   }
     
 }
 

@@ -176,7 +176,7 @@ main h2{
 
 .lista-livros {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     gap: 10px;
     margin-top: 20px;
 }
@@ -199,11 +199,7 @@ main h2{
     color: #000;
 }
 
-.conteudoMain {
-    display: flex;
-    align-items: stretch;
-    gap: 10px;
-}
+
 
 .enquete,
 .ultimasLeituras {
@@ -498,15 +494,7 @@ display: none;
         width: 50%;
     }
 
-    #menu {
-	display: block;
-	font-size: 2rem;
-	font-weight: 700;
-	text-decoration: none;
-	padding: 0.5rem 0.75rem;
-	background-color:steelblue;
-	color: white;
-    }
+   
 
     header {
     flex-wrap: wrap;
@@ -575,6 +563,12 @@ color: white;
 .obrigada img {
   width: 100%;
   margin-bottom: 127px;
+}
+
+.lista-livros {
+    display: block;
+    
+
 }
 
 
