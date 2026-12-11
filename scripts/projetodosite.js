@@ -183,10 +183,12 @@ if(itemLocalStorage !== null)
 {
 
     const livroEscolhido = document.querySelector('#livroescolhido')
-    console.log("ENTREI AQUI")
 
-    livroEscolhido.textContent = itemLocalStorage;
-
+    if(livroEscolhido)
+    {
+       livroEscolhido.textContent = itemLocalStorage;
+    }
+    
 }
 
 
