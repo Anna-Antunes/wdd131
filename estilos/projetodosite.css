@@ -338,8 +338,8 @@ main h2{
 
 
 .formulario input[type="submit"]{
-    border-radius: none;
-    background-image: linear-gradient(#5A0001);
+    border-radius: 3px;
+    background-color: #5A0001;
     color: #fff;
     border-radius: 6px;
     padding: .8rem;
@@ -435,8 +435,8 @@ font-weight: bold;
 
 
 #filtros button{
-    border-radius: none;
-    background-image: linear-gradient(#5A0001);
+    border-radius: 3px;
+    background-color: #5A0001;
     color: #fff;
     border-radius: 6px;
     padding: .8rem;
@@ -445,11 +445,11 @@ font-weight: bold;
 }
 
 #filtros button:hover{
-    background-image:linear-gradient( #000);
+    background-color: #000;
 }
 
 #filtros .active{
-    background-image:linear-gradient( #000);
+  background-color: #000;
 }
 
 #menu{
